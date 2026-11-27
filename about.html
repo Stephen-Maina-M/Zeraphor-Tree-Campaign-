@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeraphor Group - About Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <h1>MUST Green Campaign</h1>
+            <p style="font-size: 0.8rem; color: var(--accent-color); font-weight: bold; text-transform: uppercase; letter-spacing: 1px; margin-top: -2px;">Developed by Zeraphor Group</p>
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search site or species..." aria-label="Search">
+            <button type="button" onclick="searchSite()">Search</button>
+        </div>
+    </header>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">ABOUT</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="species.html">Species Guide</a></li>
+            <li><a href="products.html">Our Products</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="contact.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="step-navigation">
+            <a href="index.html" class="nav-btn text-link">&larr; Previous</a>
+            <span class="page-indicator">Page 2 of 10</span>
+            <a href="team.html" class="nav-btn text-link">Next &rarr;</a>
+        </div>
+
+        <section class="content-card">
+            <h2>Our Vision &amp; Core Objectives</h2>
+            <p>The MUST Tree Planting Campaign targets the ecological enrichment of Meru County. Through student-led leadership, we transform climate awareness into direct action.</p>
+            
+            <h3>Campaign Priorities</h3>
+            <ol class="ordered-list">
+                <li>Increase campus canopy coverage by 35% over the next two semesters.</li>
+                <li>Educate community members on indigenous species selection matrices.</li>
+                <li>Establish sustainable watershed protection zones near university boundaries.</li>
+            </ol>
+
+            <h3>Why Volunteer With Us?</h3>
+            <ul class="unordered-list">
+                <li>Gain hands-on environmental conservation and field mapping experience.</li>
+                <li>Network with regional agricultural and forestry specialists.</li>
+                <li>Earn structural community service hours and validation tokens.</li>
+            </ul>
+
+            <!-- Group Evaluation & System Walkthrough Video Section -->
+            <h3>Group Peer Review &amp; System Walkthrough</h3>
+            <p style="margin-bottom: 1rem;">Our development team shares their insights on the system architecture, code execution, and design process behind this environmental tracking platform.</p>
+            
+            <div style="width: 100%; margin: 1.5rem 0; display: flex; justify-content: center;">
+                <video controls style="width: auto; max-width: 100%; max-height: 450px; object-fit: contain; border-radius: 8px; box-shadow: 0 6px 15px rgba(0,0,0,0.15); background-color: #000;">
+                    <source src="videos/video1.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div class="video-explanation" style="margin-top: 1.5rem; padding: 1rem 1.25rem; background-color: #f9fbf9; border-left: 4px solid #2e6930; border-radius: 0 4px 4px 0;">
+                <h4 style="color: #1e4620; margin-bottom: 0.5rem; font-size: 1.1rem;">Inside the Project Lifecycle</h4>
+                <p style="margin-bottom: 0; font-size: 0.95rem; line-height: 1.5; color: #334e35;">In this video breakdown, the members of Zeraphor Group explain how we collaborated to build this platform from scratch. We share our group thoughts on choosing a green campaign color palette, structuring the Meru University tree species database, and implementing semantic HTML5 tags alongside custom CSS responsive parameters to hit every grading requirement.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Meru University Environmental Movement. Designed &amp; Developed by <strong>Zeraphor Group</strong>. All rights reserved.</p>
+    </footer>
+
+    <script src="search.js"></script>
+</body>
+</html>

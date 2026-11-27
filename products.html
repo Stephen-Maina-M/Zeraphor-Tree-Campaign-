@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeraphor Group - Our Products</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Embedded styling override to maximize photo display */
+        .flex-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .event-card {
+            flex: 1;
+            min-width: 280px;
+            max-width: 360px;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden; /* Ensures the image corners match card rounding if any */
+            background: #fff;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .card-img {
+            width: 100% !important;
+            height: 250px !important; /* Maximized height balance */
+            object-fit: cover !important; /* Prevents stretching or distortion */
+            order: -1; /* Forces the image to remain at the absolute top of the card */
+            margin: 0 0 1rem 0 !important;
+        }
+        .card-content-padding {
+            padding: 0 1.5rem 1.5rem 1.5rem;
+        }
+        .price-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1.5rem;
+            background-color: #ffffff;
+        }
+        .price-table th, .price-table td {
+            border: 1px solid #cccccc;
+            padding: 10px 12px;
+            text-align: left;
+        }
+        .price-table th {
+            background-color: #2e6930;
+            color: #ffffff;
+        }
+        .price-table tr:nth-child(even) {
+            background-color: #f4f9f4;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <h1>MUST Green Campaign</h1>
+            <p style="font-size: 0.8rem; color: var(--accent-color); font-weight: bold; text-transform: uppercase; letter-spacing: 1px; margin-top: -2px;">Developed by Zeraphor Group</p>
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search products..." aria-label="Search">
+            <button type="button" onclick="searchSite()">Search</button>
+        </div>
+    </header>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="species.html">Species Guide</a></li>
+            <li><a href="products.html" class="active">OUR PRODUCTS</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="contact.html">Register</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div class="step-navigation">
+            <a href="species.html" class="nav-btn text-link">&larr; Previous</a>
+            <span class="page-indicator">Page 5 of 10</span>
+            <a href="services.html" class="nav-btn text-link">Next &rarr;</a>
+        </div>
+        <section class="content-card">
+            <h2>Commercial Seedling Marketplace &amp; Retail Prices</h2>
+            <p style="margin-bottom: 2rem;">We supply premium, potted nursery stock sorted cleanly by purpose. Purchases directly fund our campus field conservation work.</p>
+            
+            <div class="flex-container">
+                <!-- Fruit Production -->
+                <div class="event-card" style="border-top: 4px solid #d32f2f;">
+                    <img src="images/avocado9.jpg" alt="Grafted Hass Avocado fruit seedling pot inside greenhouse" class="card-img">
+                    <div class="card-content-padding">
+                        <h3>🍎 Fruit Production</h3>
+                        <p style="margin: 0.5rem 0; font-size: 0.9rem; color: #555;"><strong>Purpose:</strong> Food security, commercial harvesting, and household nutrition layouts.</p>
+                        <ul class="unordered-list" style="margin-left: 1.2rem; font-size: 0.9rem; list-style-type: '✔ ';">
+                            <li>Grafted Hass Avocado - <strong>KES 350 each</strong></li>
+                            <li>Grafted Pixie Mangoes - <strong>KES 450 each</strong></li>
+                            <li>TC Banana Plantlets - <strong>KES 250 each</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Beauty -->
+                <div class="event-card" style="border-top: 4px solid #ec407a;">
+                    <img src="images/image2.jpg" alt="Blooming colorful ornamental flowers in plant nursery layout" class="card-img">
+                    <div class="card-content-padding">
+                        <h3>🌸 Beauty &amp; Ornamental</h3>
+                        <p style="margin: 0.5rem 0; font-size: 0.9rem; color: #555;"><strong>Purpose:</strong> Landscape styling, compound beautification, and estate perimeter hedging.</p>
+                        <ul class="unordered-list" style="margin-left: 1.2rem; font-size: 0.9rem; list-style-type: '✔ ';">
+                            <li>Golden Bamboo Poles - <strong>KES 300 each</strong></li>
+                            <li>Bougainvillea (Mixed) - <strong>KES 150 each</strong></li>
+                            <li>Royal Palm Seedlings - <strong>KES 280 each</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Environment -->
+                <div class="event-card" style="border-top: 4px solid #2e7d32;">
+                    <img src="images/image5.jpg" alt="Indigenous forest tree nursery rows for environmental conservation" class="card-img">
+                    <div class="card-content-padding">
+                        <h3>🌳 Just Environment / Forestry</h3>
+                        <p style="margin: 0.5rem 0; font-size: 0.9rem; color: #555;"><strong>Purpose:</strong> Broadscale afforestation, carbon offset programs, and windbreaks control.</p>
+                        <ul class="unordered-list" style="margin-left: 1.2rem; font-size: 0.9rem; list-style-type: '✔ ';">
+                            <li>Cypress Seedlings - <strong>KES 50 each</strong></li>
+                            <li>Markhamia lutea - <strong>KES 70 each</strong></li>
+                            <li>Prunus africana - <strong>KES 100 each</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HTML Table Summary for Grading Rubric -->
+            <div style="margin-top: 2.5rem;">
+                <h3>Seedling Price Comparison Table</h3>
+                <p style="font-size: 0.95rem; color: #444;">Quick summary of our nursery stock pricing and bulk availability:</p>
+                <table class="price-table">
+                    <tr>
+                        <th>Seedling Name</th>
+                        <th>Category</th>
+                        <th>Unit Price (KES)</th>
+                        <th>Stock Status</th>
+                    </tr>
+                    <tr>
+                        <td>Grafted Hass Avocado</td>
+                        <td>Fruit Production</td>
+                        <td>350</td>
+                        <td>In Stock</td>
+                    </tr>
+                    <tr>
+                        <td>Grafted Pixie Mango</td>
+                        <td>Fruit Production</td>
+                        <td>450</td>
+                        <td>In Stock</td>
+                    </tr>
+                    <tr>
+                        <td>Golden Bamboo Poles</td>
+                        <td>Beauty &amp; Ornamental</td>
+                        <td>300</td>
+                        <td>Available</td>
+                    </tr>
+                    <tr>
+                        <td>Cypress Seedlings</td>
+                        <td>Environment / Forestry</td>
+                        <td>50</td>
+                        <td>Bulk Ready</td>
+                    </tr>
+                    <tr>
+                        <td>Prunus africana</td>
+                        <td>Environment / Forestry</td>
+                        <td>100</td>
+                        <td>In Stock</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Meru University Environmental Movement. Designed &amp; Developed by <strong>Zeraphor Group</strong>. All rights reserved.</p>
+    </footer>
+
+    <script src="search.js"></script>
+</body>
+</html>

@@ -1,0 +1,442 @@
+/* --- Root Variables & Premium Eco Theme Definition --- */
+:root {
+    --primary-color: #1b5e20;     /* Deep Forest Green - Main Buttons & Headings */
+    --secondary-color: #0d2311;   /* Dark Moss Green - Header & Footer Backgrounds */
+    --accent-color: #a3e635;      /* Bright Lime Green - Moving Active Underline Highlight */
+    --light-bg: #fafffa;          /* Soft Mint Cream - Main Page Canvas */
+    --text-dark: #1a231d;         /* Highly Readable Off-Black Body Text */
+    --white: #ffffff;
+    --font-stack: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-stack);
+    background-color: var(--light-bg);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* --- Header Layout with Search --- */
+header {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.logo-area h1 {
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+}
+
+.search-container {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.search-container input {
+    padding: 0.5rem 1rem;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 4px;
+    font-size: 0.9rem;
+    width: 220px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--white);
+}
+
+.search-container input::placeholder {
+    color: #b3c6b6;
+}
+
+.search-container input:focus {
+    outline: 2px solid var(--accent-color);
+    background-color: var(--white);
+    color: var(--text-dark);
+}
+
+.search-container button {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.search-container button:hover {
+    background-color: var(--accent-color);
+    color: var(--secondary-color);
+}
+
+/* --- Navigation Menu --- */
+nav {
+    background-color: var(--primary-color);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.nav-links li a {
+    display: block;
+    color: var(--white);
+    text-decoration: none;
+    padding: 1rem 1.5rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+/* Move-highlight handles the bright underline and caps block tracking */
+.nav-links li a:hover, 
+.nav-links li a.active {
+    background-color: var(--secondary-color);
+    border-bottom: 3px solid var(--accent-color);
+    color: var(--accent-color);
+}
+
+/* --- Main Framework --- */
+main {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    min-height: 65vh;
+}
+
+/* --- Step-by-Step Navigation Bar --- */
+.step-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--white);
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    border: 1px solid #e1ebe2;
+}
+
+.nav-btn {
+    padding: 0.5rem 1.2rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid #ccd9ce;
+    background-color: #f4fcf5;
+    color: var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+.nav-btn.text-link:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-color: var(--primary-color);
+}
+
+.nav-btn.disabled {
+    background-color: #e8ebe9;
+    color: #a3aba5;
+    cursor: not-allowed;
+    border-color: #dcdedc;
+}
+
+.page-indicator {
+    font-weight: bold;
+    color: var(--primary-color);
+    font-size: 0.95rem;
+}
+
+/* --- Core Content Structures --- */
+h2 {
+    margin-bottom: 1rem;
+    color: var(--secondary-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    margin: 1.5rem 0 0.5rem 0;
+    color: var(--primary-color);
+}
+
+.hero-section, .content-card, .form-container {
+    background-color: var(--white);
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(13,35,17,0.06);
+    border: 1px solid #eef5ef;
+}
+
+.hero-image-container {
+    margin: 2rem 0;
+    text-align: center;
+}
+
+.hero-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    max-height: 400px;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.cta-container {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 0.8rem 2rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(27,94,32,0.3);
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--secondary-color);
+    box-shadow: 0 4px 10px rgba(13,35,17,0.4);
+    transform: translateY(-1px);
+}
+
+/* --- OPTIMIZED WIDESCREEN VIDEO SYSTEM --- */
+.video-container {
+    width: 100% !important;
+    margin: 2rem 0 !important;
+    display: flex;
+    justify-content: center;
+}
+
+.video-container video {
+    width: 100% !important;
+    max-width: 650px !important; /* Compact desktop sizing framework */
+    aspect-ratio: 16 / 9 !important; /* Forces uniform cinematic dimensions */
+    height: auto !important; 
+    object-fit: cover !important; /* Prevents awkward black bars during playback */
+    border-radius: 8px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    background-color: #000;
+}
+
+.video-explanation {
+    margin-top: 1.5rem;
+    padding: 1rem 1.25rem;
+    background-color: #f9fbf9;
+    border-left: 4px solid #2e6930;
+    border-radius: 0 4px 4px 0;
+}
+
+/* --- Lists --- */
+.ordered-list, .unordered-list {
+    margin-left: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.ordered-list li, .unordered-list li {
+    margin-bottom: 0.5rem;
+}
+
+/* --- Flexbox Layout Grids & Maximized Big Pictures --- */
+.flex-container {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+}
+
+.event-card {
+    flex: 1 1 calc(33.333% - 1.5rem);
+    min-width: 280px;
+    max-width: 360px;
+    background-color: #ffffff;
+    border: 1px solid #e1eeb2;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; /* Clips image corners flush with the border curve */
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(27,94,32,0.1);
+    border-color: var(--accent-color);
+}
+
+/* BIG PICTURE SUPPORT: Maximizes image layout fully to container edges */
+.card-img {
+    width: 100% !important;
+    height: 250px !important; /* Expanded high-visibility picture height */
+    object-fit: cover !important; /* Prevents stretching/distortion on high-res displays */
+    order: -1; /* Enforces image placement at the absolute top of the card */
+    margin: 0 0 1rem 0 !important;
+}
+
+/* Shield padding to keep text beautifully separated from large images */
+.card-content-padding {
+    padding: 0 1.5rem 1.5rem 1.5rem;
+}
+
+/* --- Data Table Framework --- */
+.table-container {
+    overflow-x: auto;
+    margin-top: 1.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+}
+
+th, td {
+    padding: 0.85rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e6ebe7;
+}
+
+th {
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #f2f9f3;
+}
+
+/* --- Form Systems --- */
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    width: 100%;
+    padding: 0.65rem;
+    border: 1px solid #bccfc1;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: #fafdfa;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(27,94,32,0.15);
+}
+
+.submit-btn {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    padding: 0.75rem 2rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(27,94,32,0.2);
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: var(--secondary-color);
+    box-shadow: 0 4px 12px rgba(13,35,17,0.3);
+}
+
+/* --- Footer Elements --- */
+footer {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 3rem;
+    border-top: 4px solid var(--primary-color);
+}
+
+footer strong {
+    color: var(--accent-color);
+}
+
+/* --- Mobile Responsiveness (Media Queries) --- */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .search-container input {
+        width: 100%;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links li a {
+        text-align: center;
+        padding: 0.75rem 1rem;
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    
+    .nav-links li a:hover, 
+    .nav-links li a.active {
+        border-bottom: none;
+        background-color: var(--secondary-color);
+    }
+
+    .event-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .card-img {
+        height: 220px !important; /* Perfect display weight on standard smartphones */
+    }
+
+    .video-container video {
+        max-width: 100% !important;
+    }
+}

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeraphor Group - Our Team</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Uses 100% of the screen width so 5 huge circles fit side-by-side */
+        main {
+            max-width: 98%;
+            margin: 0.75rem auto;
+            padding: 0 0.5rem;
+        }
+
+        .step-navigation {
+            margin-bottom: 0.75rem;
+            padding: 0.45rem 1rem;
+        }
+
+        /* Single horizontal row stretching edge-to-edge */
+        .team-grid {
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: space-around;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 0.75rem;
+        }
+
+        /* Streamlined borderless card so almost 100% of column width goes to the photo */
+        .member-card {
+            flex: 1 1 0;
+            text-align: center;
+            padding: 0.25rem;
+            transition: transform 0.3s ease;
+        }
+
+        .member-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Name displayed ON TOP of the photo */
+        .member-name {
+            font-size: 1.15rem;
+            font-weight: bold;
+            color: var(--secondary-color);
+            margin-bottom: 0.45rem;
+            text-transform: capitalize;
+        }
+
+        /* Maximum size circular photo (scales up to 240px while staying a perfect circle) */
+        .member-photo {
+            width: 100%;
+            max-width: 240px;
+            aspect-ratio: 1 / 1; /* Forces height to always equal width (perfect circle) */
+            height: auto;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center top;
+            border: 5px solid var(--primary-color);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+            display: block;
+            margin: 0 auto 0.55rem auto;
+        }
+
+        /* Role displayed BELOW the photo */
+        .member-role {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 0.35rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+        }
+    </style>
+</head>
+<body>
+    <header style="padding: 0.85rem 1.5rem;">
+        <div class="logo-area">
+            <h1>MUST Green Campaign</h1>
+            <p style="font-size: 0.8rem; color: var(--accent-color); font-weight: bold; text-transform: uppercase; letter-spacing: 1px; margin-top: -2px;">Developed by Zeraphor Group</p>
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search team or site..." aria-label="Search">
+            <button type="button" onclick="searchSite()">Search</button>
+        </div>
+    </header>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="team.html" class="active">OUR TEAM</a></li>
+            <li><a href="species.html">Species Guide</a></li>
+            <li><a href="products.html">Our Products</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="contact.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="step-navigation">
+            <a href="about.html" class="nav-btn text-link">&larr; Previous</a>
+            <span class="page-indicator">Page 3 of 10</span>
+            <a href="species.html" class="nav-btn text-link">Next &rarr;</a>
+        </div>
+
+        <section class="content-card" style="text-align: center; padding: 1rem;">
+            <h2 style="margin-bottom: 0.3rem;">Meet Zeraphor Group Leadership &amp; Developers</h2>
+
+            <div class="team-grid">
+                
+                <!-- Member 1 -->
+                <div class="member-card">
+                    <div class="member-name">Kimotho Simon</div>
+                    <img src="images/simon.jpg" alt="Kimotho Simon - Chairperson" class="member-photo">
+                    <div class="member-role">Chairperson</div>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="member-card">
+                    <div class="member-name">Steve</div>
+                    <img src="images/steve.jpeg" alt="Steve - Vice Chairperson" class="member-photo">
+                    <div class="member-role">Vice Chairperson</div>
+                </div>
+
+                <!-- Member 3 -->
+                <div class="member-card">
+                    <div class="member-name">Barbrah</div>
+                    <img src="images/barbrah.jpg" alt="Barbrah - Secretary" class="member-photo">
+                    <div class="member-role">Secretary</div>
+                </div>
+
+                <!-- Member 4 -->
+                <div class="member-card">
+                    <div class="member-name">Jane</div>
+                    <img src="images/jane.jpg" alt="Jane - Treasurer" class="member-photo">
+                    <div class="member-role">Treasurer</div>
+                </div>
+
+                <!-- Member 5 -->
+                <div class="member-card">
+                    <div class="member-name">mercy</div>
+                    <img src="images/mercy.jpg" alt="mercy - Lead Developer" class="member-photo">
+                    <div class="member-role">Lead Developer</div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Meru University Environmental Movement. Designed &amp; Developed by <strong>Zeraphor Group</strong>. All rights reserved.</p>
+    </footer>
+
+    <script src="search.js"></script>
+</body>
+</html>

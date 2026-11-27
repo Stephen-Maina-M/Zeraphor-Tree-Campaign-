@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeraphor Group - Species Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Horizontal row alignment utilizing modern Flexbox rules */
+        .species-grid-row {
+            display: flex;
+            gap: 1.25rem;
+            justify-content: space-between;
+            margin-top: 1.5rem;
+        }
+
+        /* Each tree species card column container */
+        .species-card-col {
+            flex: 1;
+            background-color: #f9fbf9;
+            border-top: 4px solid #2e6930;
+            border-radius: 6px;
+            padding: 1rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+            text-align: left;
+        }
+
+        /* Responsive "Good Big" column picture dimensions */
+        .species-card-col img {
+            width: 100%;
+            height: 240px; /* Large, prominent individual photo dimensions */
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 0.75rem;
+            display: block;
+        }
+
+        .species-card-col h4 {
+            color: #1e4620;
+            margin: 0 0 0.25rem 0;
+            font-size: 1.1rem;
+        }
+
+        .species-card-col .meta {
+            font-size: 0.85rem;
+            color: #666666;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .species-card-col p {
+            font-size: 0.9rem;
+            line-height: 1.4;
+            color: #334e35;
+            margin: 0;
+        }
+
+        /* Mobile collapse view configuration */
+        @media screen and (max-width: 768px) {
+            .species-grid-row {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <h1>MUST Green Campaign</h1>
+            <p style="font-size: 0.8rem; color: var(--accent-color); font-weight: bold; text-transform: uppercase; letter-spacing: 1px; margin-top: -2px;">Developed by Zeraphor Group</p>
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search site or species..." aria-label="Search">
+            <button type="button" onclick="searchSite()">Search</button>
+        </div>
+    </header>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="species.html" class="active">SPECIES GUIDE</a></li>
+            <li><a href="products.html">Our Products</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="contact.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="step-navigation">
+            <a href="team.html" class="nav-btn text-link">&larr; Previous</a>
+            <span class="page-indicator">Page 4 of 10</span>
+            <a href="products.html" class="nav-btn text-link">Next &rarr;</a>
+        </div>
+
+        <section class="content-card" style="text-align: center; padding: 1.5rem 2rem;">
+            <h2>MUST Botanical Species Guide</h2>
+            <p style="color: #555555; margin-bottom: 0;">Our environmental database maps primary fruit-bearing trees thriving across Meru County.</p>
+            
+            <!-- Three-column layout setup -->
+            <div class="species-grid-row">
+                
+                <!-- Tree Card 1 -->
+                <div class="species-card-col">
+                    <img src="images/mango.jpg" alt="Mango tree">
+                    <h4>Mangifera indica</h4>
+                    <span class="meta">🌳 Mango | Height: 15M</span>
+                    <p>Thrives in warm Meru lowlands. Produces nutrient-rich fruit harvests while offering broad, cooling canopy shade.</p>
+                </div>
+
+                <!-- Tree Card 2 -->
+                <div class="species-card-col">
+                    <img src="images/avocado.jpg" alt="Avocado tree">
+                    <h4>Persea americana</h4>
+                    <span class="meta">🌳 Avocado | Height: 20M</span>
+                    <p>High-value agroforestry crop well suited to Meru highlands. Dense foliage prevents soil erosion and supports local nutrition.</p>
+                </div>
+
+                <!-- Tree Card 3 -->
+                <div class="species-card-col">
+                    <img src="images/pawpaw.jpg" alt="Pawpaw tree">
+                    <h4>Carica papaya</h4>
+                    <span class="meta">🌳 Pawpaw | Height: 8M</span>
+                    <p>Fast-maturing fruit tree yielding year-round harvests. Ideal for campus borders and small-scale food security gardens.</p>
+                </div>
+
+            </div>
+
+            <!-- External Hyperlink Requirement -->
+            <p style="margin-top: 1.5rem; font-size: 0.95rem; color: #334e35;">
+                For official Kenyan agroforestry and indigenous tree research, visit the 
+                <a href="https://kefri.org" target="_blank" style="color: #2e6930; font-weight: bold;">Kenya Forestry Research Institute (KEFRI)</a>.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Meru University Environmental Movement. Designed & Developed by <strong>Zeraphor Group</strong>. All rights reserved.</p>
+    </footer>
+
+    <script src="search.js"></script>
+</body>
+</html>

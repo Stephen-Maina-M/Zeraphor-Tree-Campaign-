@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeraphor Group - Campaign Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <h1>MUST Green Campaign</h1>
+            <p style="font-size: 0.8rem; color: var(--accent-color); font-weight: bold; text-transform: uppercase; letter-spacing: 1px; margin-top: -2px;">Developed by Zeraphor Group</p>
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search events..." aria-label="Search">
+            <button type="button" onclick="searchSite()">Search</button>
+        </div>
+    </header>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="species.html">Species Guide</a></li>
+            <li><a href="products.html">Our Products</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="events.html" class="active">EVENTS</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="contact.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="step-navigation">
+            <a href="services.html" class="nav-btn text-link">&larr; Previous</a>
+            <span class="page-indicator">Page 7 of 10</span>
+            <a href="faq.html" class="nav-btn text-link">Next &rarr;</a>
+        </div>
+
+        <section class="content-card" style="text-align: center; padding: 2rem;">
+            <h2>December Planting Campaign Drives</h2>
+            <p style="margin-bottom: 1rem; color: #555555;">Join Zeraphor Group this December as we run our final targeted campus reforestation exercises.</p>
+            
+            <!-- Side-by-Side Flex Box Partner Container -->
+            <div class="events-split-layout">
+                
+                <!-- Left Side Frame: Reuses your high-impact picture asset -->
+                <div class="events-image-column">
+                    <img src="images/picture7.jpg" alt="Meru University beautiful green sustainable landscape and trees canopy environment">
+                </div>
+
+                <!-- Right Side Timeline -->
+                <div class="events-schedule-column">
+                    <h3 style="color: #1e4620; border-bottom: 2px solid #e8f5e9; padding-bottom: 0.4rem; margin-bottom: 1rem; font-size: 1.25rem;">📅 December 2026 Schedule</h3>
+                    
+                    <div class="timeline-item">
+                        <span style="display: inline-block; background-color: #2e6930; color: #ffffff; padding: 0.2rem 0.5rem; font-size: 0.8rem; font-weight: bold; border-radius: 4px; margin-bottom: 0.4rem;">Dec 04, 2026</span>
+                        <h4 style="margin: 0 0 0.25rem 0; color: #1e4620; font-size: 1.05rem;">Main Campus Forest Drive</h4>
+                        <p style="margin: 0; font-size: 0.9rem; color: #334e35; line-height: 1.4;">Targeting western perimeter fences to form a dense windbreak barrier zone.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span style="display: inline-block; background-color: #2e6930; color: #ffffff; padding: 0.2rem 0.5rem; font-size: 0.8rem; font-weight: bold; border-radius: 4px; margin-bottom: 0.4rem;">Dec 11, 2026</span>
+                        <h4 style="margin: 0 0 0.25rem 0; color: #1e4620; font-size: 1.05rem;">Riverbank Stabilization</h4>
+                        <p style="margin: 0; font-size: 0.9rem; color: #334e35; line-height: 1.4;">Planting moisture-retaining deep root saplings along seasonal campus water pathways.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span style="display: inline-block; background-color: #2e6930; color: #ffffff; padding: 0.2rem 0.5rem; font-size: 0.8rem; font-weight: bold; border-radius: 4px; margin-bottom: 0.4rem;">Dec 18, 2026</span>
+                        <h4 style="margin: 0 0 0.25rem 0; color: #1e4620; font-size: 1.05rem;">Graduation Grounds Setup</h4>
+                        <p style="margin: 0; font-size: 0.9rem; color: #334e35; line-height: 1.4;">Strategic shade building around pavillions ahead of high capacity university graduation cycles.</p>
+                    </div>
+                </div>
+                
+            </div>
+
+            <!-- Direct Hyperlink Button to Registration Page -->
+            <div style="margin-top: 1.5rem;">
+                <a href="contact.html" class="cta-button">Register for December Events</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Meru University Environmental Movement. Designed &amp; Developed by <strong>Zeraphor Group</strong>. All rights reserved.</p>
+    </footer>
+
+    <script src="search.js"></script>
+</body>
+</html>

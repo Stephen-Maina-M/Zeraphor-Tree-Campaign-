@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeraphor Group - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <h1>MUST Green Campaign</h1>
+            <p style="font-size: 0.8rem; color: var(--accent-color); font-weight: bold; text-transform: uppercase; letter-spacing: 1px; margin-top: -2px;">Developed by Zeraphor Group</p>
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search site or species..." aria-label="Search">
+            <button type="button" onclick="searchSite()">Search</button>
+        </div>
+    </header>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">HOME</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="species.html">Species Guide</a></li>
+            <li><a href="products.html">Our Products</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="contact.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="step-navigation">
+            <button class="nav-btn disabled" disabled>&larr; Previous</button>
+            <span class="page-indicator">Page 1 of 10</span>
+            <a href="about.html" class="nav-btn text-link">Next &rarr;</a>
+        </div>
+
+        <section class="content-card" style="text-align: center;">
+            <h2>Planting Trees for a Greener Tomorrow at Meru University</h2>
+            <p style="max-width: 850px; margin: 0 auto 1.5rem auto; line-height: 1.6; color: #444444;">Welcome to the environmental portal designed by Zeraphor Group. Join the Meru University of Science and Technology (MUST) environmental movement. Our mission is to restore local ecosystems, combat regional climate changes, and beautify our campus boundaries through strategic tree-planting campaigns.</p>
+            
+            <!-- Massive Team Visual Container Linked to CSS -->
+            <div class="massive-hero-frame">
+                <img src="images/zeraphor.jpeg" alt="Official group photo of Zeraphor Group project development team" style="width: 100%; max-width: 260px; height: auto; border-radius: 8px; filter: contrast(1.06) saturate(1.05);">
+            </div>
+            
+            <div class="cta-container" style="margin-top: 1.5rem;">
+                <a href="about.html" class="cta-button">Learn More About Us</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Meru University Environmental Movement. Designed &amp; Developed by <strong>Zeraphor Group</strong>. All rights reserved.</p>
+    </footer>
+
+    <script src="search.js"></script>
+</body>
+</html>

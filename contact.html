@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeraphor Group - Register</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Keeps Male and Female radio buttons neatly aligned on one horizontal line */
+        .gender-options {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+            margin-top: 0.4rem;
+        }
+        .gender-options label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-weight: normal;
+            margin-bottom: 0;
+            cursor: pointer;
+        }
+        .gender-options input[type="radio"] {
+            width: auto;
+            margin: 0;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <h1>MUST Green Campaign</h1>
+            <p style="font-size: 0.8rem; color: var(--accent-color); font-weight: bold; text-transform: uppercase; letter-spacing: 1px; margin-top: -2px;">Developed by Zeraphor Group</p>
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search registration..." aria-label="Search">
+            <button type="button" onclick="searchSite()">Search</button>
+        </div>
+    </header>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="species.html">Species Guide</a></li>
+            <li><a href="products.html">Our Products</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="contact.html" class="active">REGISTER</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="step-navigation">
+            <a href="help.html" class="nav-btn text-link">&larr; Previous</a>
+            <span class="page-indicator">Page 10 of 10</span>
+            <button class="nav-btn disabled" disabled>Next &rarr;</button>
+        </div>
+
+        <div class="flex-container" style="align-items: flex-start; gap: 2rem;">
+            <!-- Column 1: Onboarding Path -->
+            <section class="content-card" style="flex: 1 1 45%; margin-top: 0;">
+                <h2>How to Join the Campaign</h2>
+                <p>Follow these steps to engage with Zeraphor Group's environmental network activation:</p>
+                
+                <dl style="margin-top: 1rem;">
+                    <dt style="font-weight: bold; color: var(--primary-color);">1. Complete Digital Registration</dt>
+                    <dd style="margin-left: 1rem; margin-bottom: 1rem;">Fill the processing form matrix located adjacent to this informational panel.</dd>
+                    
+                    <dt style="font-weight: bold; color: var(--primary-color);">2. Select Engagement Focus</dt>
+                    <dd style="margin-left: 1rem; margin-bottom: 1rem;">Declare if you seek volunteer status, December event booking, seedling inventory purchase, or training bookings.</dd>
+                    
+                    <dt style="font-weight: bold; color: var(--primary-color);">3. Obtain Orientation Access</dt>
+                    <dd style="margin-left: 1rem; margin-bottom: 1rem;">Receive scheduled project briefs dispatched straight to your university inbox infrastructure.</dd>
+                </dl>
+            </section>
+
+            <!-- Column 2: The Core HTML Form Requirement -->
+            <section class="form-container" style="flex: 1 1 50%; margin-top: 0;">
+                <h2>Engagement Portal</h2>
+                <form onsubmit="confirmRegistration(event)">
+                    <div class="form-group">
+                        <label for="fullname">Full Name:</label>
+                        <input type="text" id="fullname" name="fullname" required placeholder="Official Student/Corporate Name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="regno">Registration / ID Number:</label>
+                        <input type="text" id="regno" name="regno" required placeholder="e.g., CT201/XXXXX/26">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" required placeholder="username@student.must.ac.ke">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Gender:</label>
+                        <div class="gender-options">
+                            <label for="gender-male">
+                                <input type="radio" id="gender-male" name="gender" value="Male" required> Male
+                            </label>
+                            <label for="gender-female">
+                                <input type="radio" id="gender-female" name="gender" value="Female" required> Female
+                            </label>
+                        </div>
+                    </div>
+
+                    <b>AGRICULTURAL ACTIVITIES <b>:
+
+                    <input type="checkbox" name="agricultural activities"
+                 value= "planting trees"> planting trees
+
+<input type="checkbox" name="agricultural activities"
+                 value= "cultivating trees"> cultivating trees
+
+<input type="checkbox" name="agricultural activities"
+                 value= "monitoring trees"> monitoring trees
+
+
+<input type="checkbox" name="agricultural activities"
+                 value= "watering trees"> watering trees
+
+                    <div class="form-group">
+                        <label for="engagement-type">Registration Path Intent:</label>
+                        <select id="engagement-type" name="engagement_type" required>
+                            <option value="">-- Choose Option --</option>
+                            <option value="vol">Join as Campaign Volunteer</option>
+                            <option value="event">Register for December Planting Events</option>
+                            <option value="prod">Purchase Seedling Products Stock</option>
+                            <option value="serv">Book Corporate Training Package Bracket</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit Form</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Meru University Environmental Movement. Designed &amp; Developed by <strong>Zeraphor Group</strong>. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function confirmRegistration(event) {
+            event.preventDefault();
+            const name = document.getElementById("fullname").value;
+            const gender = document.querySelector('input[name="gender"]:checked').value;
+            const selectBox = document.getElementById("engagement-type");
+            const chosenIntent = selectBox.options[selectBox.selectedIndex].text;
+            alert("Registration successful, " + name + " (" + gender + ")! We have recorded your selection: " + chosenIntent + ".");
+            event.target.reset();
+        }
+    </script>
+    <script src="search.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeraphor Group - Our Services</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Encloses every cell and the outer box of all tables on this page */
+        .enclosed-table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 2px solid var(--primary-color);
+            background-color: #ffffff;
+        }
+        .enclosed-table th,
+        .enclosed-table td {
+            border: 1px solid #b8ccb9;
+            padding: 0.85rem 1rem;
+            text-align: left;
+        }
+        .enclosed-table th {
+            background-color: var(--primary-color);
+            color: var(--white);
+            border: 1px solid #144718;
+        }
+        .enclosed-table tr:nth-child(even) {
+            background-color: #f4faf5;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <h1>MUST Green Campaign</h1>
+            <p style="font-size: 0.8rem; color: var(--accent-color); font-weight: bold; text-transform: uppercase; letter-spacing: 1px; margin-top: -2px;">Developed by Zeraphor Group</p>
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search services..." aria-label="Search">
+            <button type="button" onclick="searchSite()">Search</button>
+        </div>
+    </header>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="species.html">Species Guide</a></li>
+            <li><a href="products.html">Our Products</a></li>
+            <li><a href="services.html" class="active">OUR SERVICES</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="contact.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="step-navigation">
+            <a href="products.html" class="nav-btn text-link">&larr; Previous</a>
+            <span class="page-indicator">Page 6 of 10</span>
+            <a href="events.html" class="nav-btn text-link">Next &rarr;</a>
+        </div>
+
+        <section class="content-card">
+            <h2>Our Services &amp; Group Pricing Matrix</h2>
+            <p>Zeraphor Group provides professional agroforestry execution contracts alongside certified training workshops charged per individual group tier brackets.</p>
+            
+            <!-- Table 1: Pricing Matrix (Fully Enclosed) -->
+            <div class="table-container" style="margin-top: 1.5rem;">
+                <table border="1" class="enclosed-table">
+                    <thead>
+                        <tr>
+                            <th>Service Category Offered</th>
+                            <th>Client Capacity Bracket</th>
+                            <th>Project Duration</th>
+                            <th>Fee Structure (KES)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Agroforestry Group Training</strong></td>
+                            <td>Individual Bracket (1-2 Persons)</td>
+                            <td>1 Day Workshop</td>
+                            <td>5,000 per person</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Agroforestry Group Training</strong></td>
+                            <td>Small Group Bracket (3-5 Persons)</td>
+                            <td>2 Day Intensive</td>
+                            <td>4,500 per person</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Agroforestry Group Training</strong></td>
+                            <td>Medium Group Bracket (6-7 Persons)</td>
+                            <td>3 Day Certification</td>
+                            <td>4,000 per person</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Agroforestry Group Training</strong></td>
+                            <td>Large Institutional Bracket (8-10+ Persons)</td>
+                            <td>5 Day Full Mastery</td>
+                            <td>3,500 per person</td>
+                        </tr>
+                        <tr style="border-top: 2px solid var(--primary-color);">
+                            <td><strong>Institutional Planting Layout</strong></td>
+                            <td>Schools / Small Local NGOs</td>
+                            <td>0.5 Acre Canopy Setup</td>
+                            <td>45,000 flat rate</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Institutional Planting Layout</strong></td>
+                            <td>Corporate Headquarters Properties</td>
+                            <td>1+ Acre Full Forest Setup</td>
+                            <td>85,000 flat rate</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Compound Landscape Design</strong></td>
+                            <td>Private Residential Spaces</td>
+                            <td>Aesthetic Boundary Hedging</td>
+                            <td>25,000 flat rate</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Table 2: Step-by-Step Service Execution Process (Fully Enclosed) -->
+            <h3 style="margin-top: 2rem;">Service Execution &amp; Delivery Schedule</h3>
+            <p>Below is our structured 4-stage workflow from initial site inspection to final certification:</p>
+
+            <div class="table-container" style="margin-top: 1rem;">
+                <table border="1" class="enclosed-table">
+                    <thead>
+                        <tr>
+                            <th>Step</th>
+                            <th>Execution Phase</th>
+                            <th>Key Activities</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>1</strong></td>
+                            <td><strong>Site Assessment &amp; Soil Testing</strong></td>
+                            <td>Our student forestry team visits your compound or institutional land to evaluate soil drainage and space.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>2</strong></td>
+                            <td><strong>Species Selection &amp; Quotation</strong></td>
+                            <td>We recommend suitable indigenous or fruit trees and issue an official fee breakdown based on your group bracket.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>3</strong></td>
+                            <td><strong>Land Preparation &amp; Planting</strong></td>
+                            <td>Our field crew digs holes, applies organic manure, and plants the seedlings during optimal weather windows.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>4</strong></td>
+                            <td><strong>Post-Planting Monitoring &amp; Certification</strong></td>
+                            <td>We conduct follow-up survival checks and award completion certificates to workshop participants.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Meru University Environmental Movement. Designed &amp; Developed by <strong>Zeraphor Group</strong>. All rights reserved.</p>
+    </footer>
+
+    <script src="search.js"></script>
+</body>
+</html>
